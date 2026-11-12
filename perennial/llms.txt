@@ -1,0 +1,29 @@
+# Perennial
+
+> Perennial is a free Android game with three new logic puzzles every day: Stars (a star battle), Balance (a binary puzzle) and Paint (a nonogram). Every puzzle has exactly one solution and can be solved by reasoning alone, with no guessing. It plays offline and needs no account.
+
+Key facts:
+
+- Platform: Android 7.0 and later, phones and tablets. Not available on iOS.
+- Price: free, supported by ads. No in-app purchases and no subscription.
+- Daily set: three puzzles, one of each kind, new at midnight local time, the same for every player on the same date. Monday and Tuesday are easy, Wednesday to Friday medium, Saturday and Sunday hard.
+- Content: 730 days of daily sets and 1,350 practice puzzles are included in the app.
+- Streak: solving one puzzle keeps the streak; solving all three makes the day's flower bloom in the garden. One missed day can be repaired the next day.
+- Hints: a hint fills one cell and explains the reasoning in a sentence, with the cells it depends on outlined.
+- Ads: a banner on the home and result screens, and sometimes a full-screen ad between puzzles. Never during a puzzle.
+- Privacy: no accounts; progress stays on the device. Google AdMob and Firebase may collect an advertising ID, approximate location from IP address, and usage and crash data.
+- Developer: Amar Duwal, an independent developer in Nepal. Contact: duwal.amar2006@gmail.com
+- Package name: com.amarduwal.perennial
+
+The three puzzles:
+
+- Stars: place one star in every row, every column and every coloured shape. No two stars may touch, not even diagonally. Known generally as a star battle puzzle.
+- Balance: fill every row and column half dark and half light, with never three alike side by side. Known generally as a binary puzzle, Binairo or Takuzu.
+- Paint: number clues give the lengths of the filled runs in each row and column. Known generally as a nonogram, Picross or paint by numbers.
+
+## Pages
+
+- [Home](https://amarduwal.github.io/perennial/): what the game is, the three puzzles, how a day works, questions and answers
+- [Support and how to play](https://amarduwal.github.io/perennial/support.html): rules and controls for each puzzle, hints, streaks, common problems
+- [Privacy policy](https://amarduwal.github.io/perennial/privacy-policy.html)
+- [Terms of service](https://amarduwal.github.io/perennial/terms-of-service.html)
